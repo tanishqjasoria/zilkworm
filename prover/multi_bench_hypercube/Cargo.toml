@@ -1,0 +1,25 @@
+[workspace]
+# Standalone workspace; excluded from zilkworm/prover/Cargo.toml workspace
+# because zilkworm's guest_turbo pins a different sp1_bls12_381 version that
+# conflicts with kzg-rs (pulled in via rsp-client-executor).
+
+[package]
+name = "multi_bench_hypercube"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "multi_bench_hypercube"
+path = "src/main.rs"
+
+[dependencies]
+sp1-sdk = { git = "https://github.com/erigontech/sp1.git", branch = "erigon/patches-v6.0.2" }
+sp1-core-executor = { git = "https://github.com/erigontech/sp1.git", branch = "erigon/patches-v6.0.2" }
+tokio = { version = "1", features = ["full"] }
+eyre = "0.6"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+clap = { version = "4.0", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = "0.4"
+hex = "0.4"

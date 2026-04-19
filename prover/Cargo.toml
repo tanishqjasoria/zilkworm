@@ -5,6 +5,7 @@ members = [
     "prover_turbo",
     "guest_turbo",
 ]
+exclude = ["multi_bench_hypercube"]
 resolver = "2"
 
 [workspace.dependencies]

@@ -4424,6 +4424,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "multi_bench_hypercube"
+version = "0.1.0"
+dependencies = [
+ "alloy-primitives",
+ "alloy-rlp",
+ "chrono",
+ "clap",
+ "eyre",
+ "hex",
+ "serde",
+ "serde_json",
+ "sp1-core-executor 6.0.2",
+ "sp1-sdk 6.0.2",
+ "tokio",
+ "tracing-subscriber",
+]
+
+[[package]]
 name = "multimap"
 version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
